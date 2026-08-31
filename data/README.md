@@ -6,10 +6,7 @@ Dataset yang digunakan dalam analisis ini bersumber dari **Badan Pangan Nasional
 
 | Berkas | Deskripsi |
 |---|---|
-| `raw/food_security_kalimantan_2024.csv` | Data mentah: indeks ketahanan pangan (Y) + 8 variabel prediktor (X1–X8) + koordinat lokasi per kabupaten/kota |
-| `raw/lokasi_pengamatan.csv` | Daftar 56 kabupaten/kota beserta indeks lokasi (i = 1–56) dan koordinat (longitude, latitude) |
-
-> **Catatan:** letakkan file CSV hasil ekspor datamu di folder `raw/` ini dengan nama di atas (atau sesuaikan nama di `scripts/`). File data mentah sengaja tidak disertakan di draf ini — silakan ekspor ulang dari sumber Bapanas atau dari data skripsi aslimu, lalu commit ke folder ini.
+| `raw/food_security_kalimantan_2024.xlsx` | Data mentah: indeks ketahanan pangan (Y) + 8 variabel prediktor (X1–X8) + koordinat lokasi per kabupaten/kota |
 
 ## Kamus Variabel
 

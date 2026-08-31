@@ -1,0 +1,12 @@
+# R package dependencies for this project
+# Install with: Rscript scripts/00_install_packages.R
+#
+# R version used: >= 4.2.0
+
+car        # multicollinearity test (VIF)
+MASS       # mvrnorm() - multivariate normal sampler (BGWR)
+pscl       # rigamma() - inverse gamma sampler (BGWR)
+sf         # spatial data handling
+tmap       # thematic (choropleth) mapping
+dplyr      # data wrangling
+ggplot2    # visualization

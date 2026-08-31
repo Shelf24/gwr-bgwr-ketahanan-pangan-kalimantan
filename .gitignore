@@ -1,0 +1,12 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large / regenerable outputs (uncomment if you don't want to commit these)
+# output/report/*.rds

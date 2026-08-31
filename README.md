@@ -49,7 +49,7 @@ Ketahanan pangan di Indonesia bervariasi antar wilayah, dan regresi biasa tidak 
 | X7 | Angka harapan hidup saat lahir | Tahun |
 | X8 | Persentase balita stunting | % |
 
-Dataset mentah ada di [`data/`](data/) (lihat [data/README.md](data/README.md) untuk detail & cara memperoleh ulang data dari Bapanas).
+Dataset mentah ada di [`data/`](data/).
 
 ---
 

@@ -49,6 +49,65 @@ Ketahanan pangan di Indonesia bervariasi antar wilayah, dan regresi biasa tidak 
 | X7 | Angka harapan hidup saat lahir | Tahun |
 | X8 | Persentase balita stunting | % |
 
+| Kode | Lokasi |
+| --- | --- |
+| 1 | Sambas |
+| 2 | Mempawah |
+| 3 | Sanggau |
+| 4 | Ketapang |
+| 5 | Sintang |
+| 6 | Kapuas Hulu |
+| 7 | Bengkayang |
+| 8 | Landak |
+| 9 | Sekadau |
+| 10 | Melawi |
+| 11 | Kayong Utara |
+| 12 | Kubu Raya |
+| 13 | Kota Pontianak |
+| 14 | Kota Singkawang |
+| 15 | Kotawaringin Barat |
+| 16 | Kotawaringin Timur |
+| 17 | Kapuas |
+| 18 | Barito Selatan |
+| 19 | Barito Utara |
+| 20 | Katingan |
+| 21 | Seruyan |
+| 22 | Sukamara |
+| 23 | Lamandau |
+| 24 | Gunung Mas |
+| 25 | Pulang Pisau |
+| 26 | Murung Raya |
+| 27 | Barito Timur |
+| 28 | Kota Palangkaraya |
+| 29 | Tanah Laut |
+| 30 | Kotabaru |
+| 31 | Banjar |
+| 32 | Barito Kuala |
+| 33 | Tapin |
+| 34 | Hulu Sungai Selatan |
+| 35 | Hulu Sungai Tengah |
+| 36 | Hulu Sungai Utara |
+| 37 | Tabalong |
+| 38 | Tanah Bumbu |
+| 39 | Balangan |
+| 40 | Kota Banjarmasin |
+| 41 | Kota Banjarbaru |
+| 42 | Paser |
+| 43 | Kutai Kartanegara |
+| 44 | Berau |
+| 45 | Kutai Barat |
+| 46 | Kutai Timur |
+| 47 | Penajam Paser Utara |
+| 48 | Mahakam Ulu |
+| 49 | Kota Balikpapan |
+| 50 | Kota Samarinda |
+| 51 | Kota Bontang |
+| 52 | Bulungan |
+| 53 | Malinau |
+| 54 | Nunukan |
+| 55 | Tana Tidung |
+| 56 | Kota Tarakan |
+
 Dataset mentah ada di [`data/`](data/).
 
 ---

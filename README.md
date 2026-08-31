@@ -113,27 +113,9 @@ gwr-bgwr-ketahanan-pangan-kalimantan/
 └── requirements.txt / DESCRIPTION
 ```
 
-## 🚀 Menjalankan Ulang Analisis
-
-```bash
-# clone repo
-git clone https://github.com/<username>/gwr-bgwr-ketahanan-pangan-kalimantan.git
-cd gwr-bgwr-ketahanan-pangan-kalimantan
-
-# install dependency R
-Rscript scripts/00_install_packages.R
-
-# jalankan pipeline
-Rscript scripts/01_deskriptif.R
-Rscript scripts/02_gwr.R
-Rscript scripts/03_bgwr.R
-```
-
----
-
 ## 👤 Kontak
 
 **Raditya Arya Kosasih** — S1 Statistika
-[LinkedIn](https://linkedin.com/in/raditya-arya-kosasih) · [Email](mailto:example@email.com)
+[LinkedIn](https://linkedin.com/in/raditya-arya-kosasih) · [Email](kosasihradityaarya@gmail.com)
 
 *Proyek ini diadaptasi dari skripsi untuk keperluan portofolio data analyst/data scientist.*
